@@ -1,2 +1,6 @@
 packages:
   - apps/web
+
+allowBuilds:
+  '@astryxdesign/cli': true
+  '@astryxdesign/core': true

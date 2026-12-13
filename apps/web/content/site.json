@@ -1,0 +1,24 @@
+{
+  "name": "Undugu Vero",
+  "domain": "https://unduguvero.com",
+  "language": "en",
+  "description": "A community platform supporting growth, inclusion, self-reliance and education.",
+  "parentOrganization": "Friends of Bierlmeier Family Foundation",
+  "communities": ["Undugu Kawangware", "Undugu Imara"],
+  "mission": [
+    { "id": "community-growth", "title": "Community growth", "copy": "Make room for people and communities to grow together." },
+    { "id": "financial-inclusion", "title": "Financial inclusion", "copy": "Support clearer participation in community financial activity." },
+    { "id": "empowerment", "title": "Empowerment", "copy": "Give members and community leaders useful ways to take part." },
+    { "id": "self-reliance", "title": "Self-reliance", "copy": "Support people as they work toward shared and personal goals." },
+    { "id": "education", "title": "Education", "copy": "Keep learning and opportunity close to the community story." }
+  ],
+  "navigation": [
+    { "label": "Our purpose", "href": "/about" },
+    { "label": "Communities", "href": "/communities" },
+    { "label": "How it works", "href": "/how-it-works" },
+    { "label": "Capabilities", "href": "/capabilities" },
+    { "label": "Partnerships", "href": "/partners" },
+    { "label": "Enquire", "href": "/contact" }
+  ],
+  "publication": { "indexingEnabled": false, "operatorDetailsApproved": false, "legalContentApproved": false, "capabilityStatusesApproved": false, "redirectsReviewed": false }
+}
