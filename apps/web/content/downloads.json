@@ -1,0 +1,10 @@
+[
+  {
+    "id": "member-app", "name": "Undugu", "audience": "Members and invited participants", "platform": "Android release destination pending approval", "available": false, "url": null,
+    "message": "The member app download is not available from this site yet. A release link and access instructions must be approved first. Installing an app does not create membership."
+  },
+  {
+    "id": "admin-app", "name": "Undugu Admin", "audience": "Authorized administrators in the Foundation's two CBOs", "platform": "Android release destination pending approval", "available": false, "url": null,
+    "message": "The administrator app download is not available from this site yet. Access is for authorized administrators and does not grant authority by installation."
+  }
+]

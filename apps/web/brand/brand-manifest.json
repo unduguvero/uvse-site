@@ -1,0 +1,41 @@
+{
+  "brand": "Undugu Vero",
+  "sourcePackage": "mianni-undugu-marketing-handoff-2026-12-09",
+  "paletteSource": "brand-corrections/unduguvero/uvse-brand.ts",
+  "typographySource": "brand-corrections/unduguvero/typography.ts",
+  "themeFoundation": "assets/unduguvero/theme.ts",
+  "themeImplementation": "apps/web/brand/undugu-theme.ts",
+  "colors": {
+    "emeraldGreen": "#004f2e",
+    "jadeGreen": "#006850",
+    "leafGreen": "#457534",
+    "fenceGreen": "#09332c",
+    "blindForest": "#12221a",
+    "pineNight": "#0f261b",
+    "lemonPulp": "#f4c430",
+    "sneezeweeds": "#f2b635",
+    "gold": "#d4af37",
+    "whiteChalk": "#f6f4f1",
+    "basaltBlack": "#1c1f1d",
+    "logoGreen": "#2e6d44",
+    "logoGold": "#e8ae2d"
+  },
+  "typography": [
+    { "family": "IBM Plex Sans", "role": "heading and display", "weights": "100-700", "file": "apps/web/public/fonts/ibm-plex-sans-variable.woff2", "license": "apps/web/public/fonts/licenses/OFL-IBM-Plex-Sans.txt" },
+    { "family": "Inter", "role": "body and interface", "weights": "100-900", "file": "apps/web/public/fonts/inter-variable.woff2", "license": "apps/web/public/fonts/licenses/OFL-Inter.txt" },
+    { "family": "Fira Code", "role": "selected numeric and monospace detail", "weights": "300-700", "file": "apps/web/public/fonts/fira-code-variable.woff2", "license": "apps/web/public/fonts/licenses/OFL-Fira-Code.txt" }
+  ],
+  "logo": { "sourceVariant": "assets/unduguvero/uvse-no-bg-light.svg", "websiteFile": "apps/web/public/brand/undugu-vero-mark.svg", "treatment": "The supplied light variant includes its central white disc. Keep it on light surfaces." },
+  "photography": [
+    { "file": "children-1.webp", "source": "assets/images/unduguvero/children-1.jpg", "use": "homepage community context; illustrative" },
+    { "file": "children-2.webp", "source": "assets/images/unduguvero/children-2.jpg", "use": "education theme; illustrative" },
+    { "file": "children-3.webp", "source": "assets/images/unduguvero/children-3.jpg", "use": "community and learning context; illustrative" },
+    { "file": "mother+child-1.webp", "source": "assets/images/unduguvero/mother+child-1.jpg", "use": "family context; illustrative" },
+    { "file": "mother+child-2.webp", "source": "assets/images/unduguvero/mother+child-2.jpg", "use": "family context; illustrative" },
+    { "file": "mother+child-3.webp", "source": "assets/images/unduguvero/mother+child-3.jpg", "use": "family context; illustrative" },
+    { "file": "people-working1.webp", "source": "assets/images/unduguvero/people-working1.jpg", "use": "livelihoods theme; illustrative" },
+    { "file": "people-working2.webp", "source": "assets/images/unduguvero/people-working2.jpg", "use": "livelihoods theme; illustrative" },
+    { "file": "people-working3.webp", "source": "assets/images/unduguvero/people-working3.jpg", "use": "livelihoods theme; illustrative" }
+  ],
+  "editorialRule": "Supplied photographs do not identify Foundation/CBO members, beneficiaries, programme participants or specific activities."
+}

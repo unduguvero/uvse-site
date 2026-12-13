@@ -1,8 +1,8 @@
-# Undugu Vero Site
+# Undugu Vero Marketing Site
 
-This repository contains one private pnpm workspace app at `apps/web`. Its only authored page is `/`, with the title `Undugu Vero`.
+This repository contains the public Undugu Vero marketing site in `apps/web`. It is separate from authenticated UVSE app surfaces. The site uses Next.js, React, TypeScript and Astryx with its own green/yellow theme and repository-managed JSON content.
 
-## Toolchain and local checks
+## Local development
 
 - Node.js: `24.22.3` (`.node-version`)
 - pnpm: `12.21.0` (`packageManager`)
@@ -11,22 +11,15 @@ This repository contains one private pnpm workspace app at `apps/web`. Its only 
 - Turborepo: `2.11.14`
 - Tailwind CSS / PostCSS integration: `4.3.5`
 
-Run from the repository root:
+Run from the repository root with the pinned toolchain:
 
 ```sh
-corepack pnpm install --frozen-lockfile
-corepack pnpm lint
-corepack pnpm typecheck
-corepack pnpm build
-corepack pnpm --filter @unduguvero/uvse-site-web exec next start --hostname 127.0.0.1 --port 3100
-python3 scripts/solo_governance.py verify
+fnm exec --using=24.22.3 corepack pnpm@12.21.0 install --frozen-lockfile
+fnm exec --using=24.22.3 corepack pnpm@12.21.0 dev
 ```
 
-The production build is in `apps/web/.next`. `next start` defaults to port 3000 and binds `0.0.0.0`; the local command above explicitly uses loopback and port 3100. No application environment variables or secrets are required.
-Governance verification records the current clean source; shared hooks remain intentionally uninstalled.
+The marketing pages and content are locally reviewable. Copy approved server-side values from `.env.example` into the ignored `apps/web/.env.local`. Forms are visibly inactive by default and require Resend credentials, an approved recipient, operator wording and privacy wording before activation. A success state means Resend accepted the email request, not that it reached the recipient's mailbox. The app download records intentionally have no approved destinations. Search-engine indexing is disabled unless `SITE_PUBLISHABLE=true` is explicitly configured after the publication gates are closed.
 
-## Future hosting configuration
+## Publication dependencies
 
-This site is intentionally unhosted. For a future HCode or compatible generic Node host, use the repository root as the workspace directory, install with `corepack pnpm install --frozen-lockfile`, build with `corepack pnpm build`, and start with `corepack pnpm start`. Set the platform's `PORT`; Next.js listens on that port and binds `0.0.0.0` by default. The runtime output is the Next.js `.next` directory; retain the app's runtime dependencies and generated build output.
-
-For Vercel, use the repository root as the project root so the root lockfile and workspace configuration remain available, select the Next.js framework, and use `corepack pnpm install --frozen-lockfile` and `corepack pnpm build`. Leave output-directory detection to the Next.js framework integration. No deployment project, domain, credential, or provider integration is configured here.
+See [`apps/web/docs/content-status.md`](apps/web/docs/content-status.md). The current source is not a release candidate: exact lead recipients, approved public/legal details, capability availability, app distribution links and existing-domain redirect inventory remain open. This repository remains unhosted.
