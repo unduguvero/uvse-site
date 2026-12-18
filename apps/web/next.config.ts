@@ -13,7 +13,7 @@ const preservedPaths = [
 
 const config: NextConfig = {
   output: "standalone",
-  outputFileTracingRoot: resolve(import.meta.dirname, "../.."),
+  outputFileTracingRoot: resolve(__dirname, "../.."),
   async redirects() {
     return preservedPaths.map((source) => ({
       source,
