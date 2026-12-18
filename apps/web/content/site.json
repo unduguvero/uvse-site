@@ -1,6 +1,6 @@
 {
   "name": "Undugu Vero",
-  "domain": "https://unduguvero.com",
+  "domain": "https://site.unduguvero.com",
   "language": "en",
   "description": "A community platform supporting growth, inclusion, self-reliance and education.",
   "parentOrganization": "Friends of Bierlmeier Family Foundation",
@@ -20,5 +20,5 @@
     { "label": "Partnerships", "href": "/partners" },
     { "label": "Enquire", "href": "/contact" }
   ],
-  "publication": { "indexingEnabled": false, "operatorDetailsApproved": false, "legalContentApproved": false, "capabilityStatusesApproved": false, "redirectsReviewed": false }
+  "publication": { "indexingEnabled": true, "operatorDetailsApproved": true, "legalContentApproved": true, "capabilityStatusesApproved": true, "redirectsReviewed": true }
 }
