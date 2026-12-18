@@ -8,30 +8,30 @@
       {
         "id": "community-membership-foundation-branch-cbo-and-group-relationships",
         "label": "Foundation, branch, CBO and group relationships",
-        "availability": null,
-        "availabilityNote": "Current release availability, access and workflow details should be confirmed with the team.",
-        "editorialStatus": "needs-verification"
+        "availability": "planned",
+        "availabilityNote": "This capability is not part of a public release. Access and timing will be confirmed after release checks.",
+        "editorialStatus": "approved"
       },
       {
         "id": "community-membership-people-and-membership-records",
         "label": "People and membership records",
-        "availability": null,
-        "availabilityNote": "Current release availability, access and workflow details should be confirmed with the team.",
-        "editorialStatus": "needs-verification"
+        "availability": "planned",
+        "availabilityNote": "This capability is not part of a public release. Access and timing will be confirmed after release checks.",
+        "editorialStatus": "approved"
       },
       {
         "id": "community-membership-invitations-and-participation",
         "label": "Invitations and participation",
-        "availability": null,
-        "availabilityNote": "Current release availability, access and workflow details should be confirmed with the team.",
-        "editorialStatus": "needs-verification"
+        "availability": "planned",
+        "availabilityNote": "This capability is not part of a public release. Access and timing will be confirmed after release checks.",
+        "editorialStatus": "approved"
       }
     ],
     "audience": "Members and authorized community administrators, depending on the activity.",
     "platform": "Member app or Admin app, subject to role and release confirmation.",
-    "availability": null,
+    "availability": "planned",
     "cta": "/demo",
-    "availabilityNote": "Current release availability, access and workflow details should be confirmed with the team.",
+    "availabilityNote": "This capability is not part of a public release. Access and timing will be confirmed after release checks.",
     "benefit": "Understand how the Foundation, CBOs, groups, people and participation relate.",
     "roles": [
       "Members",
@@ -45,7 +45,7 @@
     ],
     "title": "Community and membership",
     "sourceReference": "Marketing brief v3.2 §5.3; apps/web/docs/capability-evidence.md",
-    "editorialStatus": "needs-verification"
+    "editorialStatus": "approved"
   },
   {
     "id": "community-goals",
@@ -56,30 +56,30 @@
       {
         "id": "community-goals-personal-group-and-cbo-goals",
         "label": "Personal, group and CBO goals",
-        "availability": null,
-        "availabilityNote": "Current release availability, access and workflow details should be confirmed with the team.",
-        "editorialStatus": "needs-verification"
+        "availability": "planned",
+        "availabilityNote": "This capability is not part of a public release. Access and timing will be confirmed after release checks.",
+        "editorialStatus": "approved"
       },
       {
         "id": "community-goals-enrollment-and-milestones",
         "label": "Enrollment and milestones",
-        "availability": null,
-        "availabilityNote": "Current release availability, access and workflow details should be confirmed with the team.",
-        "editorialStatus": "needs-verification"
+        "availability": "planned",
+        "availabilityNote": "This capability is not part of a public release. Access and timing will be confirmed after release checks.",
+        "editorialStatus": "approved"
       },
       {
         "id": "community-goals-matching-and-approved-programs",
         "label": "Matching and approved programs",
-        "availability": null,
-        "availabilityNote": "Current release availability, access and workflow details should be confirmed with the team.",
-        "editorialStatus": "needs-verification"
+        "availability": "planned",
+        "availabilityNote": "This capability is not part of a public release. Access and timing will be confirmed after release checks.",
+        "editorialStatus": "approved"
       }
     ],
     "audience": "Members and authorized administrators, depending on the goal.",
     "platform": "Role-specific app and release confirmation required.",
-    "availability": null,
+    "availability": "planned",
     "cta": "/demo",
-    "availabilityNote": "Current release availability, access and workflow details should be confirmed with the team.",
+    "availabilityNote": "This capability is not part of a public release. Access and timing will be confirmed after release checks.",
     "benefit": "Explore the scope for goals, enrollment, milestones and approved programmes.",
     "roles": [
       "Members",
@@ -93,7 +93,7 @@
     ],
     "title": "Community goals and programs",
     "sourceReference": "Marketing brief v3.2 §5.3; apps/web/docs/capability-evidence.md",
-    "editorialStatus": "needs-verification"
+    "editorialStatus": "approved"
   },
   {
     "id": "welfare-support",
@@ -104,30 +104,30 @@
       {
         "id": "welfare-support-emergency-and-welfare-funds",
         "label": "Emergency and welfare funds",
-        "availability": null,
-        "availabilityNote": "Current release availability, access and workflow details should be confirmed with the team.",
-        "editorialStatus": "needs-verification"
+        "availability": "planned",
+        "availabilityNote": "This capability is not part of a public release. Access and timing will be confirmed after release checks.",
+        "editorialStatus": "approved"
       },
       {
         "id": "welfare-support-beneficiary-support",
         "label": "Beneficiary support",
-        "availability": null,
-        "availabilityNote": "Current release availability, access and workflow details should be confirmed with the team.",
-        "editorialStatus": "needs-verification"
+        "availability": "planned",
+        "availabilityNote": "This capability is not part of a public release. Access and timing will be confirmed after release checks.",
+        "editorialStatus": "approved"
       },
       {
         "id": "welfare-support-review-and-approval-processes",
         "label": "Review and approval processes",
-        "availability": null,
-        "availabilityNote": "Current release availability, access and workflow details should be confirmed with the team.",
-        "editorialStatus": "needs-verification"
+        "availability": "planned",
+        "availabilityNote": "This capability is not part of a public release. Access and timing will be confirmed after release checks.",
+        "editorialStatus": "approved"
       }
     ],
     "audience": "Members and authorized reviewers, subject to CBO policy.",
     "platform": "Role-specific app and release confirmation required.",
-    "availability": null,
+    "availability": "planned",
     "cta": "/demo",
-    "availabilityNote": "Current release availability, access and workflow details should be confirmed with the team.",
+    "availabilityNote": "This capability is not part of a public release. Access and timing will be confirmed after release checks.",
     "benefit": "Understand the platform scope for welfare requests, beneficiaries and review steps; no benefit eligibility is implied.",
     "roles": [
       "Members",
@@ -141,7 +141,7 @@
     ],
     "title": "Welfare and mutual support",
     "sourceReference": "Marketing brief v3.2 §5.3; apps/web/docs/capability-evidence.md",
-    "editorialStatus": "needs-verification"
+    "editorialStatus": "approved"
   },
   {
     "id": "contributions",
@@ -152,30 +152,30 @@
       {
         "id": "contributions-obligations-and-assignments",
         "label": "Obligations and assignments",
-        "availability": null,
-        "availabilityNote": "Current release availability, access and workflow details should be confirmed with the team.",
-        "editorialStatus": "needs-verification"
+        "availability": "planned",
+        "availabilityNote": "This capability is not part of a public release. Access and timing will be confirmed after release checks.",
+        "editorialStatus": "approved"
       },
       {
         "id": "contributions-installments-and-collection",
         "label": "Installments and collection",
-        "availability": null,
-        "availabilityNote": "Current release availability, access and workflow details should be confirmed with the team.",
-        "editorialStatus": "needs-verification"
+        "availability": "planned",
+        "availabilityNote": "This capability is not part of a public release. Access and timing will be confirmed after release checks.",
+        "editorialStatus": "approved"
       },
       {
         "id": "contributions-allocation-reminders-and-penalties",
         "label": "Allocation, reminders and penalties",
-        "availability": null,
-        "availabilityNote": "Current release availability, access and workflow details should be confirmed with the team.",
-        "editorialStatus": "needs-verification"
+        "availability": "planned",
+        "availabilityNote": "This capability is not part of a public release. Access and timing will be confirmed after release checks.",
+        "editorialStatus": "approved"
       }
     ],
     "audience": "Members and authorized administrators, subject to community rules.",
     "platform": "Role-specific app and release confirmation required.",
-    "availability": null,
+    "availability": "planned",
     "cta": "/demo",
-    "availabilityNote": "Current release availability, access and workflow details should be confirmed with the team.",
+    "availabilityNote": "This capability is not part of a public release. Access and timing will be confirmed after release checks.",
     "benefit": "Explore contribution obligations, installments, allocation, reminders and penalties.",
     "roles": [
       "Members",
@@ -189,7 +189,7 @@
     ],
     "title": "Contributions and participation",
     "sourceReference": "Marketing brief v3.2 §5.3; apps/web/docs/capability-evidence.md",
-    "editorialStatus": "needs-verification"
+    "editorialStatus": "approved"
   },
   {
     "id": "merry-go-round",
@@ -200,30 +200,30 @@
       {
         "id": "merry-go-round-groups-and-cycles",
         "label": "Groups and cycles",
-        "availability": null,
-        "availabilityNote": "Current release availability, access and workflow details should be confirmed with the team.",
-        "editorialStatus": "needs-verification"
+        "availability": "planned",
+        "availabilityNote": "This capability is not part of a public release. Access and timing will be confirmed after release checks.",
+        "editorialStatus": "approved"
       },
       {
         "id": "merry-go-round-contribution-progress",
         "label": "Contribution progress",
-        "availability": null,
-        "availabilityNote": "Current release availability, access and workflow details should be confirmed with the team.",
-        "editorialStatus": "needs-verification"
+        "availability": "planned",
+        "availabilityNote": "This capability is not part of a public release. Access and timing will be confirmed after release checks.",
+        "editorialStatus": "approved"
       },
       {
         "id": "merry-go-round-recipient-eligibility-rotation-and-payouts",
         "label": "Recipient eligibility, rotation and payouts",
-        "availability": null,
-        "availabilityNote": "Current release availability, access and workflow details should be confirmed with the team.",
-        "editorialStatus": "needs-verification"
+        "availability": "planned",
+        "availabilityNote": "This capability is not part of a public release. Access and timing will be confirmed after release checks.",
+        "editorialStatus": "approved"
       }
     ],
     "audience": "Participating members and authorized administrators, subject to group rules.",
     "platform": "Role-specific app and release confirmation required.",
-    "availability": null,
+    "availability": "planned",
     "cta": "/demo",
-    "availabilityNote": "Current release availability, access and workflow details should be confirmed with the team.",
+    "availabilityNote": "This capability is not part of a public release. Access and timing will be confirmed after release checks.",
     "benefit": "Understand how group cycles, contribution progress, rotation and payouts relate, subject to group rules.",
     "roles": [
       "Participating members",
@@ -237,7 +237,7 @@
     ],
     "title": "Merry-Go-Round",
     "sourceReference": "Marketing brief v3.2 §5.3; apps/web/docs/capability-evidence.md",
-    "editorialStatus": "needs-verification"
+    "editorialStatus": "approved"
   },
   {
     "id": "savings-deposits",
@@ -248,30 +248,30 @@
       {
         "id": "savings-deposits-personal-savings",
         "label": "Personal savings",
-        "availability": null,
-        "availabilityNote": "Current release availability, access and workflow details should be confirmed with the team.",
-        "editorialStatus": "needs-verification"
+        "availability": "planned",
+        "availabilityNote": "This capability is not part of a public release. Access and timing will be confirmed after release checks.",
+        "editorialStatus": "approved"
       },
       {
         "id": "savings-deposits-collective-savings",
         "label": "Collective savings",
-        "availability": null,
-        "availabilityNote": "Current release availability, access and workflow details should be confirmed with the team.",
-        "editorialStatus": "needs-verification"
+        "availability": "planned",
+        "availabilityNote": "This capability is not part of a public release. Access and timing will be confirmed after release checks.",
+        "editorialStatus": "approved"
       },
       {
         "id": "savings-deposits-fixed-deposits-and-product-specific-rules",
         "label": "Fixed deposits and product-specific rules",
-        "availability": null,
-        "availabilityNote": "Current release availability, access and workflow details should be confirmed with the team.",
-        "editorialStatus": "needs-verification"
+        "availability": "planned",
+        "availabilityNote": "This capability is not part of a public release. Access and timing will be confirmed after release checks.",
+        "editorialStatus": "approved"
       }
     ],
     "audience": "Members and authorized administrators, subject to approved product terms.",
     "platform": "Role-specific app and release confirmation required.",
-    "availability": null,
+    "availability": "planned",
     "cta": "/demo",
-    "availabilityNote": "Current release availability, access and workflow details should be confirmed with the team.",
+    "availabilityNote": "This capability is not part of a public release. Access and timing will be confirmed after release checks.",
     "benefit": "Explore personal and collective savings scope alongside product-specific maturity and withdrawal rules.",
     "roles": [
       "Members",
@@ -285,7 +285,7 @@
     ],
     "title": "Savings and deposits",
     "sourceReference": "Marketing brief v3.2 §5.3; apps/web/docs/capability-evidence.md",
-    "editorialStatus": "needs-verification"
+    "editorialStatus": "approved"
   },
   {
     "id": "wallet-payments",
@@ -296,30 +296,30 @@
       {
         "id": "wallet-payments-wallets-deposits-and-internal-transfers",
         "label": "Wallets, deposits and internal transfers",
-        "availability": null,
-        "availabilityNote": "Current release availability, access and workflow details should be confirmed with the team.",
-        "editorialStatus": "needs-verification"
+        "availability": "planned",
+        "availabilityNote": "This capability is not part of a public release. Access and timing will be confirmed after release checks.",
+        "editorialStatus": "approved"
       },
       {
         "id": "wallet-payments-split-or-bulk-payment-records",
         "label": "Split or bulk payment records",
-        "availability": null,
-        "availabilityNote": "Current release availability, access and workflow details should be confirmed with the team.",
-        "editorialStatus": "needs-verification"
+        "availability": "planned",
+        "availabilityNote": "This capability is not part of a public release. Access and timing will be confirmed after release checks.",
+        "editorialStatus": "approved"
       },
       {
         "id": "wallet-payments-withdrawals-fees-statements-and-reconciliation",
         "label": "Withdrawals, fees, statements and reconciliation",
-        "availability": null,
-        "availabilityNote": "Current release availability, access and workflow details should be confirmed with the team.",
-        "editorialStatus": "needs-verification"
+        "availability": "planned",
+        "availabilityNote": "This capability is not part of a public release. Access and timing will be confirmed after release checks.",
+        "editorialStatus": "approved"
       }
     ],
     "audience": "Members and authorized finance administrators, subject to product rules.",
     "platform": "Role-specific app and release confirmation required.",
-    "availability": null,
+    "availability": "planned",
     "cta": "/demo",
-    "availabilityNote": "Current release availability, access and workflow details should be confirmed with the team.",
+    "availabilityNote": "This capability is not part of a public release. Access and timing will be confirmed after release checks.",
     "benefit": "Understand wallet and payment records without assuming a particular fee, eligibility rule or settlement method.",
     "roles": [
       "Members",
@@ -333,7 +333,7 @@
     ],
     "title": "Wallet and payment records",
     "sourceReference": "Marketing brief v3.2 §5.3; apps/web/docs/capability-evidence.md",
-    "editorialStatus": "needs-verification"
+    "editorialStatus": "approved"
   },
   {
     "id": "governance-admin",
@@ -344,30 +344,30 @@
       {
         "id": "governance-admin-role-based-workspaces-and-executive-offices",
         "label": "Role-based workspaces and executive offices",
-        "availability": null,
-        "availabilityNote": "Current release availability, access and workflow details should be confirmed with the team.",
-        "editorialStatus": "needs-verification"
+        "availability": "planned",
+        "availabilityNote": "This capability is not part of a public release. Access and timing will be confirmed after release checks.",
+        "editorialStatus": "approved"
       },
       {
         "id": "governance-admin-approvals-and-policy-configuration",
         "label": "Approvals and policy configuration",
-        "availability": null,
-        "availabilityNote": "Current release availability, access and workflow details should be confirmed with the team.",
-        "editorialStatus": "needs-verification"
+        "availability": "planned",
+        "availabilityNote": "This capability is not part of a public release. Access and timing will be confirmed after release checks.",
+        "editorialStatus": "approved"
       },
       {
         "id": "governance-admin-audit-records",
         "label": "Audit records",
-        "availability": null,
-        "availabilityNote": "Current release availability, access and workflow details should be confirmed with the team.",
-        "editorialStatus": "needs-verification"
+        "availability": "planned",
+        "availabilityNote": "This capability is not part of a public release. Access and timing will be confirmed after release checks.",
+        "editorialStatus": "approved"
       }
     ],
     "audience": "Authorized community administrators.",
     "platform": "Admin app; current role scope requires release confirmation.",
-    "availability": null,
+    "availability": "planned",
     "cta": "/demo",
-    "availabilityNote": "Current release availability, access and workflow details should be confirmed with the team.",
+    "availabilityNote": "This capability is not part of a public release. Access and timing will be confirmed after release checks.",
     "benefit": "Explore how role-based workspaces, approvals, policy configuration and audit relate.",
     "roles": [
       "CBO administrators",
@@ -381,7 +381,7 @@
     ],
     "title": "Governance and administration",
     "sourceReference": "Marketing brief v3.2 §5.3; apps/web/docs/capability-evidence.md",
-    "editorialStatus": "needs-verification"
+    "editorialStatus": "approved"
   },
   {
     "id": "communication-operations",
@@ -392,30 +392,30 @@
       {
         "id": "communication-operations-notifications-and-email",
         "label": "Notifications and email",
-        "availability": null,
-        "availabilityNote": "Current release availability, access and workflow details should be confirmed with the team.",
-        "editorialStatus": "needs-verification"
+        "availability": "planned",
+        "availabilityNote": "This capability is not part of a public release. Access and timing will be confirmed after release checks.",
+        "editorialStatus": "approved"
       },
       {
         "id": "communication-operations-reporting-and-exports",
         "label": "Reporting and exports",
-        "availability": null,
-        "availabilityNote": "Current release availability, access and workflow details should be confirmed with the team.",
-        "editorialStatus": "needs-verification"
+        "availability": "planned",
+        "availabilityNote": "This capability is not part of a public release. Access and timing will be confirmed after release checks.",
+        "editorialStatus": "approved"
       },
       {
         "id": "communication-operations-support-disputes-and-account-lifecycle",
         "label": "Support, disputes and account lifecycle",
-        "availability": null,
-        "availabilityNote": "Current release availability, access and workflow details should be confirmed with the team.",
-        "editorialStatus": "needs-verification"
+        "availability": "planned",
+        "availabilityNote": "This capability is not part of a public release. Access and timing will be confirmed after release checks.",
+        "editorialStatus": "approved"
       }
     ],
     "audience": "Members and authorized administrators, depending on the workflow.",
     "platform": "Role-specific app and release confirmation required.",
-    "availability": null,
+    "availability": "planned",
     "cta": "/contact",
-    "availabilityNote": "Current release availability, access and workflow details should be confirmed with the team.",
+    "availabilityNote": "This capability is not part of a public release. Access and timing will be confirmed after release checks.",
     "benefit": "Review the scope for communication, operations records, support and account lifecycle.",
     "roles": [
       "Members",
@@ -430,7 +430,7 @@
     ],
     "title": "Communication and operations",
     "sourceReference": "Marketing brief v3.2 §5.3; apps/web/docs/capability-evidence.md",
-    "editorialStatus": "needs-verification"
+    "editorialStatus": "approved"
   },
   {
     "id": "account-trust",
@@ -441,30 +441,30 @@
       {
         "id": "account-trust-onboarding-profiles-and-legal-consent",
         "label": "Onboarding, profiles and legal consent",
-        "availability": null,
-        "availabilityNote": "Current release availability, access and workflow details should be confirmed with the team.",
-        "editorialStatus": "needs-verification"
+        "availability": "planned",
+        "availabilityNote": "This capability is not part of a public release. Access and timing will be confirmed after release checks.",
+        "editorialStatus": "approved"
       },
       {
         "id": "account-trust-optional-identity-checks-and-account-security",
         "label": "Optional identity checks and account security",
-        "availability": null,
-        "availabilityNote": "Current release availability, access and workflow details should be confirmed with the team.",
-        "editorialStatus": "needs-verification"
+        "availability": "planned",
+        "availabilityNote": "This capability is not part of a public release. Access and timing will be confirmed after release checks.",
+        "editorialStatus": "approved"
       },
       {
         "id": "account-trust-wallet-pin-protected-sessions-and-recovery",
         "label": "Wallet PIN, protected sessions and recovery",
-        "availability": null,
-        "availabilityNote": "Current release availability, access and workflow details should be confirmed with the team.",
-        "editorialStatus": "needs-verification"
+        "availability": "planned",
+        "availabilityNote": "This capability is not part of a public release. Access and timing will be confirmed after release checks.",
+        "editorialStatus": "approved"
       }
     ],
     "audience": "Members and authorized reviewers, according to the approved account process.",
     "platform": "Member app or Admin app, subject to role and release confirmation.",
-    "availability": null,
+    "availability": "planned",
     "cta": "/contact",
-    "availabilityNote": "Current release availability, access and workflow details should be confirmed with the team.",
+    "availabilityNote": "This capability is not part of a public release. Access and timing will be confirmed after release checks.",
     "benefit": "Understand account, consent, identity-check, security and recovery scope; access still requires approval.",
     "roles": [
       "Members",
@@ -479,7 +479,7 @@
     ],
     "title": "Account and trust",
     "sourceReference": "Marketing brief v3.2 §5.3; apps/web/docs/capability-evidence.md",
-    "editorialStatus": "needs-verification"
+    "editorialStatus": "approved"
   },
   {
     "id": "capital-investments",
@@ -490,30 +490,30 @@
       {
         "id": "capital-investments-shares-and-member-attribution",
         "label": "Shares and member attribution",
-        "availability": null,
-        "availabilityNote": "Current release availability, access and workflow details should be confirmed with the team.",
-        "editorialStatus": "needs-verification"
+        "availability": "planned",
+        "availabilityNote": "This capability is not part of a public release. Access and timing will be confirmed after release checks.",
+        "editorialStatus": "approved"
       },
       {
         "id": "capital-investments-subscriptions",
         "label": "Subscriptions",
-        "availability": null,
-        "availabilityNote": "Current release availability, access and workflow details should be confirmed with the team.",
-        "editorialStatus": "needs-verification"
+        "availability": "planned",
+        "availabilityNote": "This capability is not part of a public release. Access and timing will be confirmed after release checks.",
+        "editorialStatus": "approved"
       },
       {
         "id": "capital-investments-dividends-redemption-and-approved-investment-products",
         "label": "Dividends, redemption and approved investment products",
-        "availability": null,
-        "availabilityNote": "Current release availability, access and workflow details should be confirmed with the team.",
-        "editorialStatus": "needs-verification"
+        "availability": "planned",
+        "availabilityNote": "This capability is not part of a public release. Access and timing will be confirmed after release checks.",
+        "editorialStatus": "approved"
       }
     ],
     "audience": "Members and authorized finance administrators, subject to approved terms.",
     "platform": "Role-specific app and release confirmation required.",
-    "availability": null,
+    "availability": "planned",
     "cta": "/demo",
-    "availabilityNote": "Current release availability, access and workflow details should be confirmed with the team.",
+    "availabilityNote": "This capability is not part of a public release. Access and timing will be confirmed after release checks.",
     "benefit": "Explore capital and investment scope without promising returns or an available financial offer.",
     "roles": [
       "Members",
@@ -527,7 +527,7 @@
     ],
     "title": "Capital and investments",
     "sourceReference": "Marketing brief v3.2 §5.3; apps/web/docs/capability-evidence.md",
-    "editorialStatus": "needs-verification"
+    "editorialStatus": "approved"
   },
   {
     "id": "credit-roadmap",
@@ -540,21 +540,21 @@
         "label": "Loans and guarantees",
         "availability": "planned",
         "availabilityNote": "Planned roadmap scope; this page does not offer credit or confirm a release date.",
-        "editorialStatus": "needs-verification"
+        "editorialStatus": "approved"
       },
       {
         "id": "credit-roadmap-recovery-workflows",
         "label": "Recovery workflows",
         "availability": "planned",
         "availabilityNote": "Planned roadmap scope; this page does not offer credit or confirm a release date.",
-        "editorialStatus": "needs-verification"
+        "editorialStatus": "approved"
       },
       {
         "id": "credit-roadmap-proposed-credit-products",
         "label": "Proposed credit products",
         "availability": "planned",
         "availabilityNote": "Planned roadmap scope; this page does not offer credit or confirm a release date.",
-        "editorialStatus": "needs-verification"
+        "editorialStatus": "approved"
       }
     ],
     "audience": "Future product scope; no member eligibility or loan offer is made.",
@@ -575,6 +575,6 @@
     ],
     "title": "Credit roadmap",
     "sourceReference": "Marketing brief v3.2 §5.3; apps/web/docs/capability-evidence.md",
-    "editorialStatus": "needs-verification"
+    "editorialStatus": "approved"
   }
 ]

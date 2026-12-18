@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website", locale: "en_KE", siteName: "Undugu Vero",
     title: "Undugu Vero — Growing stronger, together",
-    description: "Community, capability and shared possibility.", url: "https://unduguvero.com",
+    description: "Community, capability and shared possibility.", url: site.domain,
   },
 };
 
