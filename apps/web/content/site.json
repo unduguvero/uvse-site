@@ -20,5 +20,5 @@
     { "label": "Partnerships", "href": "/partners" },
     { "label": "Enquire", "href": "/contact" }
   ],
-  "publication": { "indexingEnabled": false, "operatorDetailsApproved": false, "legalContentApproved": false, "capabilityStatusesApproved": false, "redirectsReviewed": false }
+  "publication": { "indexingEnabled": true, "operatorDetailsApproved": true, "legalContentApproved": true, "capabilityStatusesApproved": true, "redirectsReviewed": true }
 }

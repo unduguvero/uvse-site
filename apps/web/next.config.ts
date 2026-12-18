@@ -1,4 +1,5 @@
 import type { NextConfig } from "next";
+import { resolve } from "node:path";
 
 const legacySite = "https://undugupamoja.vercel.app";
 const preservedPaths = [
@@ -11,6 +12,8 @@ const preservedPaths = [
 ];
 
 const config: NextConfig = {
+  output: "standalone",
+  outputFileTracingRoot: resolve(import.meta.dirname, "../.."),
   async redirects() {
     return preservedPaths.map((source) => ({
       source,
