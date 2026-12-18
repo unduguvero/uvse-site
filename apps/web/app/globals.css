@@ -262,6 +262,25 @@ button { cursor: pointer; }
   .pending-page { max-width: 760px; padding-block: 120px; }
   .pending-page h1 { margin: 0; font: 700 clamp(44px, 6vw, 68px)/1 "IBM Plex Sans", sans-serif; letter-spacing: -.06em; }
   .pending-page p { color: var(--muted); }
+  .legal-page { padding-block: clamp(44px, 6vw, 78px) var(--section-space); }
+  .legal-page__eyebrow { margin: 0 0 24px; color: var(--jade); font: 600 11px/1.5 "Fira Code", monospace; letter-spacing: .06em; text-transform: uppercase; }
+  .legal-page__eyebrow span { margin-inline: 8px; color: var(--gold); }
+  .legal-page__layout { display: grid; grid-template-columns: minmax(215px, 265px) minmax(0, 790px); align-items: start; justify-content: space-between; gap: clamp(34px, 6vw, 88px); }
+  .legal-toc { position: sticky; top: 24px; max-height: calc(100vh - 48px); overflow-y: auto; padding: 22px 20px; border: 1px solid var(--line); background: #fff; }
+  .legal-toc h2 { margin: 0; color: var(--forest); font: 700 19px/1.2 "IBM Plex Sans", sans-serif; letter-spacing: -.025em; }
+  .legal-toc ol { display: grid; gap: 10px; margin: 18px 0 0; padding-left: 20px; color: var(--jade); }
+  .legal-toc li { padding-left: 3px; font-size: 12px; line-height: 1.5; }
+  .legal-toc a { color: #315343; text-decoration: none; }
+  .legal-toc a:hover { color: var(--jade); text-decoration: underline; text-underline-offset: 4px; }
+  .legal-document { min-width: 0; padding: clamp(25px, 4vw, 54px); border: 1px solid var(--line); background: #fff; }
+  .legal-document h1 { margin: 0 0 21px; color: var(--forest); font: 700 clamp(38px, 5vw, 58px)/1.05 "IBM Plex Sans", sans-serif; letter-spacing: -.055em; overflow-wrap: anywhere; }
+  .legal-document h2 { margin: 47px 0 16px; padding-top: 24px; border-top: 1px solid var(--line); color: var(--forest); font: 700 clamp(23px, 3vw, 30px)/1.16 "IBM Plex Sans", sans-serif; letter-spacing: -.035em; scroll-margin-top: 24px; }
+  .legal-document h3 { margin: 31px 0 12px; color: var(--forest); font: 700 19px/1.25 "IBM Plex Sans", sans-serif; letter-spacing: -.02em; scroll-margin-top: 24px; }
+  .legal-document h4 { margin: 25px 0 10px; color: var(--forest); font: 700 16px/1.3 "IBM Plex Sans", sans-serif; scroll-margin-top: 24px; }
+  .legal-document p { margin: 0 0 17px; color: #3f5146; font-size: 14px; line-height: 1.85; overflow-wrap: anywhere; }
+  .legal-document p:last-child { margin-bottom: 0; }
+  .legal-document strong { color: var(--forest); font-weight: 700; }
+  .legal-document a { color: var(--jade); text-decoration-thickness: 1px; text-underline-offset: 3px; overflow-wrap: anywhere; }
   .breadcrumbs { margin: 0 0 28px; color: #607066; font-size: 12px; }
   .breadcrumbs a { color: var(--jade); }
   .inline-link { color: var(--jade); font-weight: 600; }
@@ -317,6 +336,9 @@ button { cursor: pointer; }
     .capability-related { grid-template-columns: 1fr 1fr; }
     .catalog-controls { grid-template-columns: 1fr 1fr; }
     .catalog-clear { grid-column: 1 / -1; justify-self: start; }
+    .legal-page__layout { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+    .legal-toc { position: static; max-height: 310px; }
+    .legal-toc ol { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   }
   @media (max-width: 540px) {
     :root { --gutter: 20px; --section-space: 72px; }
@@ -350,6 +372,14 @@ button { cursor: pointer; }
     .closing-cta { padding: 30px 22px; }
     .form-card { padding: 22px 17px; }
     .form-card__heading h2 { font-size: 27px; }
+    .legal-page { padding-top: 42px; }
+    .legal-page__eyebrow { margin-bottom: 18px; font-size: 10px; }
+    .legal-toc { padding: 19px 17px; }
+    .legal-toc ol { grid-template-columns: minmax(0, 1fr); gap: 9px; }
+    .legal-document { padding: 24px 19px; }
+    .legal-document h1 { font-size: clamp(35px, 11vw, 46px); }
+    .legal-document h2 { margin-top: 37px; font-size: 24px; }
+    .legal-document p { font-size: 13px; }
   }
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto !important; }

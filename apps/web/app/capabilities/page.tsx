@@ -11,7 +11,7 @@ export default function CapabilitiesPage() {
       <PageIntro title="A platform for community participation." description="Explore the full platform capability catalogue, from membership and shared goals to administration, savings and financial records." />
       <section className="wrap section-wrap">
         <SectionHeading title="Platform capabilities and community programmes are different." description="A capability describes software scope. It does not confirm that a CBO runs a related programme or offers a service to every member." />
-        <p className="availability-notice"><strong>Availability guide:</strong> Available means included in the current release; Limited/pilot means access is restricted to a defined group or trial; Planned means not currently available. Product-owner approval of current release statuses remains pending. Loans, guarantees and related credit products are planned scope; this site does not offer credit.</p>
+        <p className="availability-notice"><strong>Public availability:</strong> This catalogue describes planned app capabilities. The Android apps and listed financial services are currently unavailable to the public through this site.</p>
       </section>
       <section className="wrap catalog-section"><CapabilityBrowser items={publicItems} /></section>
     </>

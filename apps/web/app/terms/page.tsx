@@ -1,8 +1,14 @@
-import Link from "next/link";
-import { PageIntro } from "../components/shell";
+import type { Metadata } from "next";
+import { LegalDocumentPage } from "../components/legal-document";
+import { getApprovedLegalDocument } from "../../lib/legal-documents";
 
-export const metadata = { title: "Terms", robots: { index: false, follow: false }, alternates: { canonical: "/terms" } };
+export const metadata: Metadata = {
+  title: "Terms of Service",
+  description:
+    "Read the current Undugu Vero Terms of Service, version 1.0.2.",
+  alternates: { canonical: "/terms" },
+};
 
 export default function TermsPage() {
-  return <><PageIntro title="Terms are awaiting approval." description="The website terms need approved operator identity and publication wording." /><section className="wrap pending-page"><p>This page is not a substitute for member terms, product terms or the Foundation’s policies. Approved website terms must be supplied before publication.</p><Link className="inline-link" href="/">Return to Undugu Vero</Link></section></>;
+  return <LegalDocumentPage document={getApprovedLegalDocument("terms_of_service")} />;
 }
