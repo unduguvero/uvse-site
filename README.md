@@ -22,4 +22,6 @@ The marketing pages and content are locally reviewable. Copy approved server-sid
 
 ## Publication dependencies
 
-See [`apps/web/docs/content-status.md`](apps/web/docs/content-status.md). The current source is not a release candidate: exact lead recipients, approved public/legal details, capability availability, app distribution links and existing-domain redirect inventory remain open. This repository remains unhosted.
+The marketing site is served on HCode at [site.unduguvero.com](https://site.unduguvero.com/). The 30 December 2026 HTTPS check verified the canonical site, the Privacy Policy and Terms of Service v1.0.2, and the Client and Admin download landing pages.
+
+The download pages await approved Android release metadata and destinations. Enquiry and demo forms are inactive pending the verified sender and the outstanding operator and privacy approvals. See the [content and release status](apps/web/docs/content-status.md).
